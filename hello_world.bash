@@ -2,6 +2,6 @@
 
 set -euo pipefail
 
-printf "%\n" "Hello, world"
+printf '%\n' 'Hello, world'
 
 exit 0
